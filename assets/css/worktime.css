@@ -1,0 +1,1036 @@
+:root {
+    --primary-color: #4a90e2;
+    --secondary-color: #7b68ee;
+    --success-color: #4caf50;
+    --danger-color: #f44336;
+    --warning-color: #ff9800;
+    --text-color: #333;
+    --text-light: #666;
+    --border-color: #e0e0e0;
+    --bg-light: #f5f5f5;
+    --white: #ffffff;
+    --shadow: 0 2px 4px rgba(0,0,0,0.1);
+    --shadow-lg: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header h2 {
+    font-size: 28px;
+    color: var(--text-color);
+    margin-bottom: 15px;
+}
+
+.tabs {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    background: var(--white);
+    padding: 8px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    width: fit-content;
+}
+
+.tabs .tab {
+    padding: 12px 32px;
+    text-decoration: none !important;
+    color: var(--text-light) !important;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s;
+    background: transparent;
+    border: 2px solid transparent;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 15px;
+    border-bottom: none !important;
+}
+
+.tabs .tab:hover {
+    color: var(--primary-color) !important;
+    background: rgba(74, 144, 226, 0.1);
+    text-decoration: none !important;
+}
+
+.tabs .tab.active {
+    color: var(--white) !important;
+    background: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 2px 8px rgba(74, 144, 226, 0.3);
+    text-decoration: none !important;
+}
+
+.sessions-section {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+}
+
+.sessions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.session-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: var(--bg-light);
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.session-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.session-date {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.session-time {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.session-duration {
+    font-weight: 600;
+    color: var(--primary-color);
+    font-size: 16px;
+}
+
+.filters-section {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: var(--shadow);
+}
+
+.filters-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    align-items: end;
+    padding-right: 5px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.filter-group select,
+.filter-group input[type="text"],
+.filter-group input[type="date"] {
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    min-width: 0;
+    margin-left: -5px;
+    padding-left: 0;
+}
+
+.btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    line-height: 1.5;
+    white-space: nowrap;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    min-width: fit-content;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: #357abd;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+    background: var(--bg-light);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover {
+    background: #e0e0e0;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.statistics-section {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: var(--shadow);
+}
+
+.statistics-section h3 {
+    font-size: 20px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background: var(--bg-light);
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.stat-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.stat-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin: 0 0 5px 0;
+}
+
+.stat-content p {
+    font-size: 13px;
+    color: var(--text-light);
+    margin: 0;
+}
+
+.worktime-section {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    margin-bottom: 30px;
+}
+
+.worktime-header {
+    margin-bottom: 20px;
+}
+
+.worktime-count {
+    font-size: 14px;
+    color: var(--text-light);
+}
+
+.sessions-table-wrapper {
+    overflow-x: auto;
+}
+
+.sessions-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sessions-table thead {
+    background: var(--bg-light);
+}
+
+.sessions-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.sessions-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+    vertical-align: top;
+}
+
+.sessions-table tbody tr:hover {
+    background: var(--bg-light);
+}
+
+.sessions-table td small {
+    display: block;
+    font-size: 12px;
+    color: var(--text-light);
+    margin-top: 4px;
+}
+
+.text-muted {
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.session-active {
+    color: var(--success-color);
+    font-weight: 600;
+}
+
+.session-duration-active {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-active {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-completed {
+    background: #e3f2fd;
+    color: #1565c0;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.pagination-link {
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--text-color);
+    transition: all 0.3s;
+}
+
+.pagination-link:hover {
+    background: var(--bg-light);
+    border-color: var(--primary-color);
+}
+
+.pagination-link.active {
+    background: var(--primary-color);
+    color: var(--white);
+    border-color: var(--primary-color);
+}
+
+.daily-stats-section {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+}
+
+.daily-stats-section h3 {
+    font-size: 20px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.daily-stats-table-wrapper {
+    overflow-x: auto;
+}
+
+.daily-stats-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.daily-stats-table thead {
+    background: var(--bg-light);
+}
+
+.daily-stats-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.daily-stats-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+.daily-stats-table tbody tr:hover {
+    background: var(--bg-light);
+}
+
+.alert {
+    padding: 12px 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.alert-error {
+    background: #ffebee;
+    color: #c62828;
+    border-left: 4px solid var(--danger-color);
+}
+
+.alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-left: 4px solid var(--success-color);
+}
+
+.timesheet-summary {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: var(--shadow);
+}
+
+.summary-card h3 {
+    font-size: 20px;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.summary-label {
+    font-size: 12px;
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+.summary-value {
+    font-size: 16px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.summary-value.positive {
+    color: var(--success-color);
+}
+
+.summary-value.negative {
+    color: var(--danger-color);
+}
+
+
+.tempo-calendar-view {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.tempo-calendar-header {
+    padding: 15px 20px;
+    background: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tempo-week-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tempo-week-total {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.tempo-calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.tempo-day-column {
+    border-right: 1px solid var(--border-color);
+    background: var(--white);
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tempo-day-column:last-child {
+    border-right: none;
+}
+
+.tempo-day-column.weekend {
+    background: #ffe0e0;
+}
+
+.tempo-day-column.weekend .tempo-day-header {
+    background: #ffcccc;
+}
+
+.tempo-day-column.weekend .tempo-day-title {
+    color: #cc0000;
+    font-weight: 700;
+}
+
+.tempo-day-header {
+    padding: 12px 10px;
+    background: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.tempo-day-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.tempo-day-hours {
+    font-size: 11px;
+    color: var(--text-light);
+}
+
+.tempo-day-content {
+    padding: 10px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.tempo-section {
+    margin-bottom: 15px;
+}
+
+.tempo-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-light);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.tempo-worklog-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px;
+    margin-bottom: 6px;
+    background: var(--white);
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    transition: all 0.2s;
+}
+
+.tempo-worklog-item:hover {
+    background: #f5f5f5;
+    border-color: var(--primary-color);
+}
+
+.tempo-worklog-icon {
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.tempo-worklog-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.tempo-worklog-text {
+    font-size: 13px;
+    color: var(--text-color);
+    line-height: 1.4;
+    margin-bottom: 2px;
+}
+
+.tempo-worklog-key {
+    font-size: 11px;
+    color: var(--text-light);
+    font-weight: 600;
+}
+
+.tempo-worklog-time {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--primary-color);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.tempo-empty-day {
+    text-align: center;
+    padding: 20px;
+    color: var(--text-light);
+    font-size: 12px;
+    font-style: italic;
+}
+
+.tempo-timesheet-view {
+    background: var(--white);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.tempo-timesheet-header {
+    padding: 15px 20px;
+    background: var(--bg-light);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.tempo-timesheet-total {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.tempo-timesheet-table-wrapper {
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.tempo-timesheet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tempo-timesheet-table thead {
+    background: var(--bg-light);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.tempo-timesheet-table th {
+    padding: 10px 8px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    white-space: nowrap;
+}
+
+.tempo-timesheet-table th:last-child {
+    border-right: none;
+}
+
+.tempo-col-issue {
+    min-width: 250px;
+    max-width: 300px;
+}
+
+.tempo-col-key {
+    min-width: 100px;
+    width: 100px;
+}
+
+.tempo-col-total {
+    min-width: 80px;
+    width: 80px;
+    text-align: center;
+}
+
+.tempo-col-day {
+    min-width: 80px;
+    width: 80px;
+    text-align: center;
+}
+
+.tempo-col-day.weekend {
+    background: #ffe0e0;
+    color: #cc0000;
+    font-weight: 600;
+}
+
+.tempo-timesheet-table th.tempo-col-day.weekend {
+    background: #ffcccc;
+    color: #cc0000;
+    font-weight: 700;
+}
+
+.tempo-timesheet-table td {
+    padding: 8px;
+    border-bottom: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+    vertical-align: top;
+}
+
+.tempo-timesheet-table td:last-child {
+    border-right: none;
+}
+
+.tempo-timesheet-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+.tempo-issue-name {
+    font-size: 13px;
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+.tempo-timesheet-table tfoot {
+    background: var(--bg-light);
+    font-weight: 600;
+}
+
+.tempo-total-row td {
+    padding: 12px 8px;
+    border-top: 2px solid var(--border-color);
+}
+
+.tempo-empty {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-light);
+    font-style: italic;
+}
+
+.table-view {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+}
+
+.timesheet-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.timesheet-table thead {
+    background: var(--bg-light);
+}
+
+.timesheet-table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text-color);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.timesheet-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+.timesheet-table tbody tr:hover {
+    background: var(--bg-light);
+}
+
+.timesheet-table tbody tr.weekend-row {
+    background: #fff3e0;
+}
+
+.timesheet-table tbody tr.weekend-row:hover {
+    background: #ffe0b2;
+}
+
+.timesheet-table .positive {
+    color: var(--success-color);
+    font-weight: 600;
+}
+
+.timesheet-table .negative {
+    color: var(--danger-color);
+    font-weight: 600;
+}
+
+.timesheet-table tfoot {
+    background: var(--bg-light);
+    font-weight: 600;
+}
+
+.timesheet-table tfoot .total-row td {
+    padding: 15px 12px;
+    border-top: 2px solid var(--border-color);
+}
+
+.day-details-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.day-details-link:hover {
+    text-decoration: underline;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal.show {
+    display: block;
+}
+
+.modal-content {
+    background-color: var(--white);
+    margin: 5% auto;
+    padding: 25px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: var(--shadow-lg);
+}
+
+.modal-close {
+    color: var(--text-light);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 20px;
+}
+
+.modal-close:hover {
+    color: var(--text-color);
+}
+
+.modal-content h3 {
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.day-details-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.day-details-table th,
+.day-details-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.day-details-table thead {
+    background: var(--bg-light);
+}
+
+.day-details-table th {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.tempo-add-worklog-btn {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.tempo-add-worklog-btn:hover {
+    background: #357abd;
+    transform: translateY(-1px);
+}
+
+.tempo-add-icon {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.form-group select,
+.form-group textarea,
+.form-group input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group select:focus,
+.form-group textarea:focus,
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.time-input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.time-input-group input {
+    width: 80px;
+}
+
+.time-input-group span {
+    font-size: 14px;
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 25px;
+}
+
+@media (max-width: 768px) {
+    .filters-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .filter-actions {
+        flex-direction: column;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tempo-calendar-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tempo-day-column {
+        min-height: 300px;
+    }
+    
+    .tempo-timesheet-table-wrapper {
+        overflow-x: scroll;
+    }
+    
+    .tempo-col-issue {
+        min-width: 200px;
+    }
+    
+    .tempo-col-day {
+        min-width: 60px;
+        width: 60px;
+    }
+    
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .timesheet-table {
+        font-size: 12px;
+    }
+    
+    .timesheet-table th,
+    .timesheet-table td {
+        padding: 8px;
+    }
+}
+
