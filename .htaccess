@@ -1,0 +1,12 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+php_flag display_errors Off
+php_flag log_errors On
+
+<FilesMatch "\.(log|sql)$">
+    Deny from all
+</FilesMatch>
+
